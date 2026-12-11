@@ -29,11 +29,11 @@ Here are some ideas to get you started:
 ## 🚀 About Me
 
 - 💼 **Full-Stack Developer** with over **13 years** of experience, specializing in **Vue.js** (7+ years of commercial experience with complex systems)
-- 🎯 **Core Stack**: Vue.js 2/3 • Typescript • Laravel • Golang • Postgres
-- 🏆 **Indie Hacker**: Solo founder of **<a href="https://bullshitapp.com" target="_blank">JustScreener</a>** - a high-load cryptocurrency screener processing **4,000+ trading pairs**
+- 🎯 **Core Stack**: Vue.js 2/3 • TypeScript • Go • Laravel • PostgreSQL • ClickHouse
+- 🏆 **Indie Hacker**: Solo founder of **<a href="https://justscreener.com/en" target="_blank">JustScreener</a>** - a high-load cryptocurrency screener checking **7,800+ trading pairs across 10 exchanges**
 - 📈 **Architecture Champion**: Successfully migrated JustScreener from PHP/Laravel to Golang, achieving **significant performance boost** and **infrastructure cost reduction**
 - 🌱 **Currently exploring**: Advanced microservices patterns and high-frequency data processing
-- 💡 **Fun Fact**: My pet project now serves **7,000+ monthly active users** and sends **150,000+ Telegram messages** - all built and maintained solo!
+- 💡 **Fun Fact**: My pet project now checks the markets every minute and delivers alerts by **Telegram and push** - all built and maintained solo!
 
 ## 🛠️ Tech Stack
 
@@ -44,6 +44,9 @@ Here are some ideas to get you started:
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Pinia](https://img.shields.io/badge/Pinia-FFDA5F?style=for-the-badge&logoColor=24292F)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![REST](https://img.shields.io/badge/-REST-333333?style=for-the-badge&logo=rest)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-333333?style=for-the-badge&logo=graphql)
 ![WebSockets](https://img.shields.io/badge/-WebSockets-333333?style=for-the-badge&logo=websocket)
@@ -56,6 +59,10 @@ Here are some ideas to get you started:
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### **DevOps & Tools**
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
@@ -64,6 +71,11 @@ Here are some ideas to get you started:
 ![Git / GitHub](https://img.shields.io/badge/-Git/GitHub-333333?style=for-the-badge&logo=github)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 
 
 ## 🎯 JustScreener - My Indie Startup Journey
@@ -75,9 +87,9 @@ package main
 
 // JustScreenerEngine handles high-frequency crypto data
 type JustScreenerEngine struct {
-    pairsProcessed    int    // 4,000+ crypto pairs
-    messagesSent      int    // 1,000+ Telegram messages
-    activeUsers       int    // 7,000+ monthly users
+    pairsProcessed    int    // 7,800+ trading pairs
+    exchanges         int    // 10 exchanges
+    deliveryChannels  string // "Telegram and push"
     processingTime    string // "every minute"
 }
 
@@ -85,25 +97,40 @@ func (j *JustScreenerEngine) Run() {
     for {
         j.collectMarketData()    // From major exchanges
         j.processAnalytics()     // Real-time calculations
-        j.sendUserNotifications()// Telegram bots
+        j.sendUserNotifications() // Telegram and push
         time.Sleep(time.Minute)  // 24/7 reliability
     }
 }
 
-// Results after Go migration:
-// ⚡ 7x performance improvement
-// 🚀 10x scale: 700 → 4,000+ pairs
+// Go migration snapshot (2025):
+// ⚡ 7x performance improvement reported at the time
+// 🚀 700 → 4,000+ pairs
 // 🌐 9 exchanges vs initial 4
-// 💰 60% infrastructure cost reduction
+// 💰 60% infrastructure cost reduction reported at the time
 // 📈 Added spot market coverage
+// Today: 7,800+ pairs across 10 exchanges, checked every minute
 ```
 
 **Key Achievements:**
 - 🚀 **Solo Development**: Single-handedly built everything from design to deployment
 - 📊 **High-Load Architecture**: Processes millions of data points daily
 - 💰 **Cost Optimization**: Reduced infrastructure costs by migrating to Golang
-- 👥 **Growing Community**: Serving 7,000+ monthly users
+- 🔔 **Alerts on Your Terms**: Custom conditions with Telegram and push delivery
 - 🔄 **Real-time Processing**: Minute-by-minute market analysis and alerts
+
+[Current market coverage and alert examples](https://justscreener.com/en) · [2025 migration snapshot](https://github.com/madebydima/madebydima/blob/451e30220a3e2d381e4768adb9982c2086ea14e4/README.md)
+
+## 🎪 MyAerial - An Events Calendar That Takes Flight
+
+[MyAerial](https://myaerial.ru/) helps people find aerial sports competitions, camps, workshops, and schools.
+
+**502 schools** · **1,019 competitions** · **241 cities** as of December 2026. [Project stats](https://myaerial.ru/about)
+
+## 🧩 More Projects
+
+- **[MyAerial CRM](https://myaerial-crm.ru/)** - Scheduling, bookings, and memberships for aerial and pole studios.
+- **[Prodamat](https://prodamat.ru/)** - Buyer requests and supplier offers for electronics sellers in Telegram.
+- **[MyScreener](https://myscreener.ru/)** - MOEX stock and bond screening, dividends, and price alerts.
 
 <!--
 ## 📊 GitHub Stats
@@ -119,9 +146,10 @@ func (j *JustScreenerEngine) Run() {
 
 ## 📫 Let's Connect!
 
-- 💼 **LinkedIn**: <a href="https://www.linkedin.com/in/madebydima/" tagret="_blank">madebydima</a>
+- 💼 **LinkedIn**: <a href="https://www.linkedin.com/in/madebydima/" target="_blank">madebydima</a>
 - 📧 **Email**: <a href="mailto:madebydima@yandex.com" target="_blank">madebydima@yandex.com</a>
-- 🔗 **Projects:**: <a href="https://bullshitapp.com" target="_blank">JustScreener</a>, <a href="https://myaerial.ru" target="_blank">My Aerial</a>
+- 🌐 **Website**: [madebydima.ru](https://madebydima.ru/)
+- 🔗 **Projects**: <a href="https://justscreener.com/en" target="_blank">JustScreener</a>, <a href="https://myaerial.ru" target="_blank">MyAerial</a>
 
 ---
 
