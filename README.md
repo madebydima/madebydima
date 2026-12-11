@@ -28,7 +28,7 @@ Here are some ideas to get you started:
 
 ## 🚀 About Me
 
-- 💼 **Full-Stack Developer** with over **13 years** of experience, specializing in **Vue.js** (7+ years of commercial experience with complex systems)
+- 💼 **Full-Stack Developer** with over **13 years** of experience
 - 🎯 **Core Stack**: Vue.js 2/3 • TypeScript • Go • Laravel • PostgreSQL • ClickHouse
 - 🏆 **Indie Hacker**: Solo founder of **<a href="https://justscreener.com/en" target="_blank">JustScreener</a>** - a high-load cryptocurrency screener checking **7,800+ trading pairs across 10 exchanges**
 - 📈 **Architecture Champion**: Successfully migrated JustScreener from PHP/Laravel to Golang, achieving **significant performance boost** and **infrastructure cost reduction**
