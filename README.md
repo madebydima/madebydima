@@ -149,7 +149,7 @@ func (j *JustScreenerEngine) Run() {
 - 💼 **LinkedIn**: <a href="https://www.linkedin.com/in/madebydima/" target="_blank">madebydima</a>
 - 📧 **Email**: <a href="mailto:madebydima@yandex.com" target="_blank">madebydima@yandex.com</a>
 - 🌐 **Website**: [madebydima.ru](https://madebydima.ru/)
-- 🔗 **Projects**: <a href="https://justscreener.com/en" target="_blank">JustScreener</a>, <a href="https://myaerial.ru" target="_blank">MyAerial</a>
+<!-- - 🔗 **Projects**: <a href="https://justscreener.com/en" target="_blank">JustScreener</a>, <a href="https://myaerial.ru" target="_blank">MyAerial</a> -->
 
 ---
 
